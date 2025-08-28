@@ -1,0 +1,32 @@
+GUIDE POUR CRÉER UN LOGO AVEC DES INITIALES PLUS GRANDES
+========================================================
+
+DIMENSIONS RECOMMANDÉES :
+- Largeur : 1024 pixels
+- Hauteur : 1024 pixels
+- Format : PNG (transparent) ou JPG
+
+SPÉCIFICATIONS POUR LES INITIALES "AC" :
+- Police : Arial Bold ou Roboto Bold
+- Taille : 400-500 pixels (très grande)
+- Couleur : Blanc (#FFFFFF) ou bleu foncé (#1E3A8A)
+- Position : Centrée dans le logo
+
+ÉTAPES :
+1. Créer un fond carré de 1024x1024 pixels
+2. Ajouter les initiales "AC" en très grande taille
+3. Centrer parfaitement les initiales
+4. Sauvegarder en PNG ou JPG
+5. Remplacer le fichier akcard_logo.png existant
+
+OUTILS RECOMMANDÉS :
+- Paint (Windows) - Gratuit
+- GIMP - Gratuit et puissant
+- Canva.com - En ligne, facile à utiliser
+- Photoshop - Professionnel
+
+CONSEILS :
+- Les initiales doivent être lisibles même en petite taille
+- Utilise des couleurs contrastées
+- Teste le logo en différentes tailles
+
